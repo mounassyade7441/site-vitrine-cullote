@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="fr">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="theme-color" content="#f6f2e9">
+	<meta name="description" content="Douce Femina, la culotte menstruelle lavable pensée pour vous accompagner avec douceur, tout au long de votre cycle.">
+	<title>Douce Femina — Le confort, naturellement</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+	<div class="announcement">DOUCEUR AU QUOTIDIEN, LIBERTÉ TOUT LE MOIS</div>
+	<header class="site-header">
+		<a class="brand" href="#accueil" aria-label="Douce Femina, accueil">Douce Femina<span>.</span></a>
+		<nav class="nav-links" aria-label="Navigation principale">
+			<a href="#promesse">Notre promesse</a>
+			<a href="#entretien">Entretien</a>
+			<a href="#questions">FAQ</a>
+			<a class="header-cta" href="#produit">Découvrir la culotte</a>
+		</nav>
+	</header>
+
+	<main>
+		<section class="hero" id="accueil">
+			<div class="hero-copy">
+				<p class="eyebrow">Le confort, naturellement</p>
+				<h1>Vos règles.<br>À votre <em>façon.</em></h1>
+				<p>La culotte menstruelle lavable qui vous laisse vivre vos journées avec douceur, confiance et un peu plus de légèreté.</p>
+				<a class="button" href="#produit">Rencontrer L'Essentielle <span class="arrow" aria-hidden="true">↗</span></a>
+				<div class="hero-note"><span>Lavable</span><span>Réutilisable</span><span>Pensée pour durer</span></div>
+			</div>
+			<div class="hero-image">
+				<img src="image/confort.jpeg" alt="Silhouette en tenue colorée, dans une lumière douce" fetchpriority="high">
+				<span class="image-caption">Du matin au soir, en confiance</span>
+			</div>
+		</section>
+
+		<!-- Le texte est répété deux fois pour que le défilement boucle sans coupure -->
+		<div class="ticker" aria-hidden="true">
+			<div class="ticker-track">
+				<span>Moins de déchets</span><b>✳</b>
+				<span>Plus de liberté</span><b>✳</b>
+				<span>Une douceur qui dure</span><b>✳</b>
+				<span>Moins de déchets</span><b>✳</b>
+				<span>Plus de liberté</span><b>✳</b>
+				<span>Une douceur qui dure</span><b>✳</b>
+			</div>
+		</div>
+
+		<section class="section" id="promesse">
+			<div class="section-inner">
+				<div class="intro">
+					<div>
+						<p class="eyebrow">Une autre routine</p>
+						<h2>Moins de contraintes.<br>Plus de vous.</h2>
+					</div>
+					<p class="intro-copy">On a imaginé <strong>L'Essentielle</strong> pour celles qui veulent une option confortable et réutilisable pendant leurs règles. Une culotte à porter, à laver, et à retrouver cycle après cycle. <strong>Simplement.</strong></p>
+				</div>
+				<div class="benefits">
+					<article class="benefit">
+						<span class="benefit-number">01</span>
+						<h3>Un confort qui suit</h3>
+						<p>Une coupe pensée pour vous accompagner sans compliquer votre quotidien.</p>
+					</article>
+					<article class="benefit">
+						<span class="benefit-number">02</span>
+						<h3>Réutilisable, vraiment</h3>
+						<p>Elle se lave et se porte à nouveau, pour une routine avec moins de jetable.</p>
+					</article>
+					<article class="benefit">
+						<span class="benefit-number">03</span>
+						<h3>À votre rythme</h3>
+						<p>Portez-la seule ou en complément, selon votre flux et vos habitudes.</p>
+					</article>
+				</div>
+			</div>
+		</section>
+
+		<section class="section product-section" id="produit">
+			<div class="section-inner product-layout">
+				<div class="product-image"><img src="image/cullote.jpeg" alt="Détail d'une tenue et de matières textiles" loading="lazy"></div>
+				<div class="product-copy">
+					<p class="eyebrow">Voici votre nouvelle essentielle</p>
+					<h2>La culotte qui pense à vous.</h2>
+					<p>Une protection lavable pour les jours de règles, conçue pour s'intégrer à votre routine. Choisissez votre taille et trouvez votre façon de la porter.</p>
+					<div class="product-meta"><strong>L'Essentielle</strong><span>Flux moyen · Taille haute</span></div>
+					<form id="product-form">
+						<div class="product-options">
+							<label for="size">Votre taille
+								<select id="size" name="size" required>
+									<option value="" selected disabled>Choisir</option>
+									<option>XS</option>
+									<option>S</option>
+									<option>M</option>
+									<option>L</option>
+									<option>XL</option>
+									<option>XXL</option>
+								</select>
+							</label>
+							<label for="color">Votre couleur
+								<select id="color" name="color">
+									<option>Gris</option>
+									<option>Noir</option>
+								</select>
+							</label>
+						</div>
+						<button class="button" type="submit">Choisir ma taille <span class="arrow" aria-hidden="true">→</span></button>
+						<p class="form-note" id="form-note" aria-live="polite"></p>
+					</form>
+					<a class="size-help" href="#questions">Un doute sur la taille ? Consultez la FAQ</a>
+				</div>
+			</div>
+		</section>
+
+		<section class="section" id="entretien">
+			<div class="section-inner care">
+				<div class="care-copy">
+					<p class="eyebrow">Après la journée</p>
+					<h2>Un petit tour en machine. Et c'est reparti.</h2>
+					<p>Un entretien facile pour prolonger la vie de votre culotte, cycle après cycle.</p>
+				</div>
+				<div class="care-list">
+					<div class="care-step"><span>01</span><p>Rincez à l'eau froide après utilisation.</p></div>
+					<div class="care-step"><span>02</span><p>Lavez en machine à 30 °C, avec des couleurs similaires.</p></div>
+					<div class="care-step"><span>03</span><p>Laissez sécher à l'air libre. Évitez l'adoucissant et le sèche-linge.</p></div>
+				</div>
+			</div>
+		</section>
+
+		<aside class="quote-band">
+			<blockquote>« Une routine plus douce, ça commence par se sentir bien dans ses choix. »</blockquote>
+			<p>Douce Femina · Le confort, naturellement</p>
+		</aside>
+
+		<section class="section" id="questions">
+			<div class="section-inner faq">
+				<div class="faq-heading">
+					<p class="eyebrow">On vous répond</p>
+					<h2>Questions de règles, réponses claires.</h2>
+					<p>Un doute avant de vous lancer ? Voici l'essentiel.</p>
+				</div>
+				<div class="faq-list">
+					<details>
+						<summary>Comment choisir ma taille ?</summary>
+						<p>Choisissez votre taille habituelle de sous-vêtements. Si vous êtes entre deux tailles, référez-vous au guide de tailles de votre marque avant l'achat.</p>
+					</details>
+					<details>
+						<summary>Est-ce que je peux la porter toute la journée ?</summary>
+						<p>La durée dépend de votre flux et de votre confort. Changez de protection dès que vous en ressentez le besoin, comme pour toute protection menstruelle.</p>
+					</details>
+					<details>
+						<summary>Comment la laver pour la garder longtemps ?</summary>
+						<p>Rincez à l'eau froide, puis passez-la en machine à 30 °C. Le séchage à l'air libre aide à préserver ses fibres absorbantes.</p>
+					</details>
+					<details>
+						<summary>Puis-je la porter avec une autre protection ?</summary>
+						<p>Oui, vous pouvez l'utiliser seule ou en complément d'une autre protection selon vos préférences et votre flux.</p>
+					</details>
+				</div>
+			</div>
+		</section>
+	</main>
+
+	<footer class="footer">
+		<div class="footer-inner">
+			<a class="brand" href="#accueil" aria-label="Douce Femina, retour en haut">Douce Femina<span>.</span></a>
+			<p>© 2026 Douce Femina. Prenez soin de vous.</p>
+			<nav class="footer-links" aria-label="Liens de pied de page">
+				<a href="#promesse">La promesse</a>
+				<a href="#entretien">Entretien</a>
+				<a href="#questions">FAQ</a>
+			</nav>
+		</div>
+	</footer>
+
+	<script src="script.js"></script>
+</body>
+</html>
